@@ -1,0 +1,248 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "V:\\BSUIR\\4k1s\\MSI\\LR2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\ciphermodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:ciphermodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\beltblockcipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:beltblockcipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\iblockcipher128.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:iblockcipher128.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|V:\\BSUIR\\4k1s\\MSI\\LR2\\keyivform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:keyivform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:utils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\keyivform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:keyivform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\binaryviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:binaryviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\binaryviewform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:binaryviewform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|V:\\BSUIR\\4k1s\\MSI\\LR2\\binaryviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:binaryviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|V:\\BSUIR\\4k1s\\MSI\\LR2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|v:\\bsuir\\4k1s\\msi\\lr2\\program.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3977B484-8B05-477B-A16E-1C6B2420B173}|LR2.csproj|solutionrelative:program.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:210250908:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CipherModes.cs",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\CipherModes.cs",
+              "RelativeDocumentMoniker": "CipherModes.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\CipherModes.cs",
+              "RelativeToolTip": "CipherModes.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAwwJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T21:25:58.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KeyIvForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\KeyIvForm.cs",
+              "RelativeDocumentMoniker": "KeyIvForm.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\KeyIvForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "KeyIvForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:54:50.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Utils.cs",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Utils.cs",
+              "RelativeDocumentMoniker": "Utils.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Utils.cs",
+              "RelativeToolTip": "Utils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T21:26:13.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BelTBlockCipher.cs",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\BelTBlockCipher.cs",
+              "RelativeDocumentMoniker": "BelTBlockCipher.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\BelTBlockCipher.cs",
+              "RelativeToolTip": "BelTBlockCipher.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T21:25:44.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IBlockCipher128.cs",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\IBlockCipher128.cs",
+              "RelativeDocumentMoniker": "IBlockCipher128.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\IBlockCipher128.cs",
+              "RelativeToolTip": "IBlockCipher128.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T21:25:31.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KeyIvForm.cs",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\KeyIvForm.cs",
+              "RelativeDocumentMoniker": "KeyIvForm.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\KeyIvForm.cs",
+              "RelativeToolTip": "KeyIvForm.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAA9wEwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T21:25:02.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BinaryViewForm.resx",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\BinaryViewForm.resx",
+              "RelativeDocumentMoniker": "BinaryViewForm.resx",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\BinaryViewForm.resx",
+              "RelativeToolTip": "BinaryViewForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-24T21:21:40.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BinaryViewForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\BinaryViewForm.cs",
+              "RelativeDocumentMoniker": "BinaryViewForm.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\BinaryViewForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BinaryViewForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T21:21:38.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T09:42:05.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.resx",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Program.resx",
+              "RelativeDocumentMoniker": "Program.resx",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Program.resx",
+              "RelativeToolTip": "Program.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-24T21:21:28.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T10:45:41.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BinaryViewForm.cs",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\BinaryViewForm.cs",
+              "RelativeDocumentMoniker": "BinaryViewForm.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\BinaryViewForm.cs",
+              "RelativeToolTip": "BinaryViewForm.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T10:43:42.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAwwPMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T09:43:32.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "V:\\BSUIR\\4k1s\\MSI\\LR2\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAwwAwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T09:42:44.393Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
